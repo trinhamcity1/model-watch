@@ -1,0 +1,128 @@
+Patient ID,Category,Phenotype name,HPO ID
+1,Abnormal,Schwannomas in the skin,HP:0100008
+1,Abnormal,skin tumors are the first clinical symptoms of this disease,HP:0008069
+1,Abnormal,neurofibromatosis-2-related skin tumors,HP:0008069
+1,Abnormal,40 skin tumors (36 schwannomas and four neurofibromas),HP:0008069
+1,Abnormal,vestibular schwannomas and meningiomas,HP:0009588
+1,Abnormal,skin schwannomas,HP:0100008
+1,Abnormal,neurofibromatosis-2-associated skin tumors,HP:0001067
+2,Abnormal,severe neurobehavioural disorder,HP:0010864
+2,Abnormal,defects in the maternally derived imprinted domain located on 15q11-q13,HP:0012275
+2,Abnormal,large interstitial deletion of 15q11-q13,No Candidate Fit
+2,Abnormal,paternal uniparental disomy (UPD) of chromosome 15,HP:0032382
+2,Abnormal,imprinting defect (ID),HP:0034338
+2,Abnormal,mutation in the E3 ubiquitin protein ligase gene (UBE3A),HP:0034140
+2,Abnormal,severe developmental delay and/or mental retardation,HP:0011344
+2,Abnormal,profound speech impairment,HP:0000750
+2,Abnormal,movement and balance disorder,HP:0100022
+2,Abnormal,AS specific behaviour typified by an easily excitable personality with an inappropriately happy affect.,HP:0031844
+2,Abnormal,"other characteristics, including microcephaly, hypopigmentation, and seizures.",HP:0000252
+2,Abnormal,classical AS phenotype,HP:6001235
+2,Abnormal,most severely affected,HP:0012828
+2,Abnormal,mutations within UBE3A,HP:0034139
+2,Abnormal,deletions,HP:0003689
+2,Abnormal,UPD and ID patients,HP:0032382
+2,Abnormal,UBE3A mutation patients,HP:0034140
+3,Abnormal,severe mental retardation,HP:0010864
+3,Abnormal,epilepsy,HP:0001250
+3,Abnormal,status epilepticus,HP:0002133
+3,Abnormal,speech disorder,HP:0002167
+3,Abnormal,stereotyped jerky movements,HP:0001336
+3,Abnormal,happy disposition and outbursts of laughter,HP:0000749
+3,Abnormal,suggestive electroencephalographic patterns,HP:0002353
+3,Abnormal,generalized epilepsy,HP:0002197
+3,Abnormal,partial epilepsy,HP:0007359
+3,Abnormal,atypical absences,HP:0007270
+3,Abnormal,myoclonic seizures,HP:0032794
+3,Abnormal,tonic-clonic seizures,HP:0002069
+3,Abnormal,epilepsy aggravated by fever,HP:0032656
+3,Abnormal,daily seizures,HP:0001250
+3,Abnormal,disabling seizures,No Candidate Fit
+3,Abnormal,multiple seizure types,HP:0031165
+3,Abnormal,refractory epilepsy,HP:0031375
+3,Abnormal,parents reported improvement,HP:0034569
+3,Abnormal,early onset,HP:0034199
+3,Abnormal,stereotyped electroclinical profile,HP:0000733
+4,Abnormal,global developmental delay,HP:0001263
+4,Abnormal,ataxia,HP:0001251
+4,Abnormal,seizures,HP:0001250
+4,Abnormal,microcephaly,HP:0000252
+4,Abnormal,Thirty six children with typical features of Angelman's syndrome,HP:0001631
+4,Abnormal,episodes of paroxysmal laughter,HP:0000749
+4,Abnormal,"The facial appearance is characterised by a prominent jaw, a wide mouth, and a pointed chin.",No Candidate Fit
+4,Abnormal,Tongue thrusting is common.,HP:0100703
+4,Abnormal,"The movement disorder consists of a wide based, ataxic gait with frequent jerky limb movements and flapping of the hands.",HP:0002066
+4,Abnormal,Tone is variable in the limbs,HP:0002509
+4,Abnormal,the plantar responses are usually flexor.,HP:0008112
+5,Abnormal,"Between the ages of 15 and 53 years, the patients had multiple central nervous system tumors of various types--mainly, bilateral acoustic neuromas.",HP:0009589
+5,Abnormal,Two or more tumors eventually developed in 20 of the patients; 9 had evidence of only bilateral acoustic neuromas.,HP:0009589
+5,Abnormal,Meningiomas and ependymomas were more common among the young patients; those who initially presented with acoustic neuromas were nearly a decade older.,HP:0009588
+5,Abnormal,Intracranial nontumoral calcifications were present in most patients and were also found in symptom-free children.,HP:0430048
+6,Abnormal,severe mental retardation,HP:0010864
+6,Abnormal,seizures,HP:0001250
+6,Abnormal,ataxia-like incoordination,HP:0002311
+6,Abnormal,deletion of the proximal long arm of chromosome 15,HP:6000439
+6,Abnormal,mild hypertelorism,HP:0000316
+6,Abnormal,ataxic-like movements,HP:0002131
+6,Abnormal,"frequent, unprovoked and prolonged bouts of laughter",HP:0000748
+6,Abnormal,facial appearance,HP:0000271
+7,Abnormal,"posterior subcapsular or capsular, cortical, or mixed lens opacities in 33 (67%) of 49 patients with neurofibromatosis 2 and retinal hamartomas in 11 (22%).",HP:0007935
+7,Abnormal,Three asymptomatic mutation carriers had cataracts,HP:0000519
+7,Abnormal,"A variety of ocular abnormalities are present in neurofibromatosis 2, including cataracts, retinal hamartomas, and ocular motor deficits.",HP:0020119
+7,Abnormal,plaque-like posterior subcapsular or capsular cataract and cortical cataract with onset under the age of 30 years.,HP:0007787
+8,Abnormal,myoclonic status epilepticus,HP:0032667
+8,Abnormal,movement problems,HP:0100022
+8,Abnormal,long-lasting periods of jerky movements,HP:0001336
+8,Abnormal,partial seizures with eye deviation and vomiting,HP:0011165
+8,Abnormal,ataxia is a constant symptom in Angelman's syndrome,HP:0002470
+8,Abnormal,transient myoclonic status epilepticus,HP:0032667
+9,Abnormal,severe mental retardation,HP:0010864
+9,Abnormal,ataxic,HP:0001251
+9,Abnormal,severely retarded,HP:0010864
+9,Abnormal,lacking recognisable speech,HP:0001344
+9,Abnormal,skewed in distribution,HP:0000267
+9,Abnormal,poor postnatal head growth,HP:6001484
+9,Abnormal,Short stature was not invariable,HP:0004322
+9,Abnormal,Hypotonia at birth was recorded,HP:0001319
+9,Abnormal,neonatal feeding difficulties were recorded,HP:0011968
+9,Abnormal,Epilepsy was present,HP:0001250
+9,Abnormal,An abnormal EEG was reported,HP:0002353
+9,Abnormal,Hypopigmentation was present,HP:0007513
+9,Abnormal,oculocutaneous albinism,HP:0001107
+9,Abnormal,could not walk independently.,HP:0002505
+9,Abnormal,Disrupted sleep patterns were present,HP:0025234
+9,Abnormal,ataxic movements,HP:0001251
+9,Abnormal,absent language,HP:0002371
+9,Abnormal,"large, wide mouth.",HP:0000154
+10,Abnormal,severe intellectual disability,HP:0010864
+10,Abnormal,lack of speech,HP:0001344
+10,Abnormal,epilepsy,HP:0001250
+10,Abnormal,microcephaly,HP:0000252
+10,Abnormal,kyphosis,HP:0002808
+10,Abnormal,ataxic or hypermotoric limb movements,HP:0002070
+10,Abnormal,facial appearance consistent with the diagnosis,HP:0000311
+10,Abnormal,deletion in the AS region was detected,HP:0003422
+10,Abnormal,large mouth and jaw with deep set eyes,HP:0000154
+10,Abnormal,Outbursts of laughter occurred in all patients,HP:0000749
+10,Abnormal,EEG was abnormal in 10/10 patients,HP:0002353
+10,Abnormal,Ocular abnormalities were reported in 3/8 patients (37.5%),HP:0000478
+10,Abnormal,"All nine who walked were ataxic with an awkward, clumsy, heavy, and/or lilting gait.",HP:0002066
+10,Abnormal,No patient had a single word of speech,HP:0002300
+10,Abnormal,Kyphosis and keratoconus are two problems of older patients.,HP:0002808
+11,Abnormal,affected individuals develop both benign and malignant tumors at an increased frequency,HP:0002664
+12,Abnormal,uniparental disomy (class II),HP:0032382
+12,Abnormal,atonic seizures,HP:0010819
+12,Abnormal,chromosome 15q11-13 deletions (class I),HP:0006818
+12,Abnormal,methylation imprinting abnormalities (class III),HP:0012274
+12,Abnormal,mutation in the UBE3A gene (class IV),No Candidate Fit
+12,Abnormal,"characteristic EEGs with diffuse bifrontally dominant high-amplitude 1- to 3-Hz notched or triphasic or polyphasic slow waves, or slow and sharp waves.",HP:0011202
+12,Abnormal,Class I patients had severe intractable epilepsy,HP:0032867
+12,Abnormal,atypical absences,HP:0007270
+12,Abnormal,myoclonias,HP:0001336
+12,Abnormal,generalized extensor tonic seizures,HP:0010818
+12,Abnormal,flexor spasms,HP:0001257
+12,Abnormal,Epileptic spasms were recorded in AS patients as old as 41 years.,HP:0011097
+12,Abnormal,drug-responsive mild epilepsy,HP:0002349
+12,Abnormal,"relatively infrequent atypical absences, myoclonias, or atonic seizures",HP:0007270
+12,Abnormal,maternally inherited chromosome 15q11-13 deletions produce severe epilepsy.,HP:0001250
+12,Abnormal,"Loss-of-function UBE3A mutations, uniparental disomy, or methylation imprint abnormalities in AS are associated with relatively mild epilepsy.",HP:0002349

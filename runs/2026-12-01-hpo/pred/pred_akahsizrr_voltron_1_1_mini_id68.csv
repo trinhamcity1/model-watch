@@ -1,0 +1,138 @@
+Patient ID,Category,Phenotype name,HPO ID
+1,Abnormal,bronchial asthma,HP:0002099
+1,Abnormal,decrease in fetal movements,HP:0001558
+1,Abnormal,birth weight was 2.8 kg,HP:0008846
+1,Abnormal,floppy with poor sucking,HP:0002033
+1,Abnormal,choking episodes that turned to be due to severe GERD,HP:0030842
+1,Abnormal,Niessel fundoplication was performed,HP:0100788
+1,Abnormal,Aspiration problems persisted,HP:0002100
+1,Abnormal,developed seizures,HP:0001250
+1,Abnormal,seizures semiology appears to be as opisthotonic posturing,No Candidate Fit
+1,Abnormal,barely can feel pain,HP:0007021
+1,Abnormal,no tears when she cries even though she has normal sweating,HP:0000522
+1,Abnormal,self-mutilating behavior by scratching her face,HP:0000742
+1,Abnormal,developmental delay affecting all domains,HP:0001263
+1,Abnormal,IQ was estimated to be 20-30,HP:0011343
+1,Abnormal,cannot talk,HP:0002300
+1,Abnormal,walk although her gait is unstable,HP:0002317
+1,Abnormal,poor growth with a significant microcephaly,HP:0001510
+1,Abnormal,subtle dysmorphia characterized as hypotelorism and tapering of fingers,HP:0000601
+1,Abnormal,MRI showed thinning of the corpus callosum and mild atrophy of the cerebellar vermis.,HP:0033725
+2,Abnormal,episode of stiffness that turned to be seizures,HP:0011175
+2,Abnormal,started to regress in his motor skills,HP:0033044
+2,Abnormal,dystonia and ataxia,HP:0001332
+2,Abnormal,"two severe episodes of seizures, high-grade fever, dystonia, hypotonia and hyperextension of the neck.",HP:0011172
+2,Abnormal,Brain MRI showed massive hemorrhagic infarction of nonvascular distribution pattern involving both posterior occipitoparietal regions within the brainstem area and cerebellum.,HP:0002170
+2,Abnormal,progressive cerebral edema and tentorial herniation.,HP:0002448
+2,Abnormal,"Muscle biopsy showed mild lipid myopathy with type 2 muscle fiber atrophy, with no morphological evidence of mitochondrial disease.",HP:0003554
+2,Abnormal,mild lipid myopathy with type 2 muscle fiber atrophy,HP:0003554
+3,Abnormal,psychomotor delay,HP:0001263
+3,Abnormal,epilepsy,HP:0001250
+3,Abnormal,global developmental delay,HP:0001263
+3,Abnormal,aggressive behavior,HP:0000718
+3,Abnormal,agenesis of corpus callosum,HP:0001274
+3,Abnormal,brain malformation,HP:0012443
+3,Abnormal,did not cry immediately after birth,No Candidate Fit
+3,Abnormal,tonic clonic with rolling of the eyes,HP:0030826
+3,Abnormal,subsequent EEGs showed multifocal discharges,HP:0010841
+3,Abnormal,speech is significantly delayed.,HP:0000750
+3,Abnormal,IQ was estimated to be 55,No Candidate Fit
+3,Abnormal,"short stature, obesity, hypertelorism and depressed nasal bridge",HP:0005280
+3,Abnormal,bilateral colpocephaly.,HP:0030048
+3,Abnormal,spina bifida at L5 as well as upper two sacral vertebrae.,HP:0009791
+3,Abnormal,right ectopic kidney lying in the pelvis close to the urinary bladder on the right side,HP:0000086
+3,Abnormal,mild bilateral hydronephrosis.,HP:0000126
+3,Abnormal,bicornuate unicollis uterus.,HP:0000813
+4,Abnormal,global developmental delay,HP:0001263
+4,Abnormal,microcephaly,HP:0000252
+4,Abnormal,bilateral strabismus,HP:0000486
+4,Abnormal,unable to follow,HP:0002066
+4,Abnormal,blind,HP:0000618
+4,Abnormal,swallowing problems with solids that progressed to liquids as well,HP:0200136
+4,Abnormal,frequent jerks which progressed to generalized tonic-clonic seizures,HP:0032795
+4,Abnormal,lose milestones,HP:0002376
+4,Abnormal,head circumference 43 cm (<3rd percentile),HP:0000252
+4,Abnormal,severe hypotonia,HP:0006829
+4,Abnormal,hypsarrhythmia and multifocal epileptic discharges,HP:0002521
+4,Abnormal,diffuse extensive abnormal T2 hyperintensity of both cerebral and cerebellar hemispheres and the corpus callosum as well as the posterior limb of the both internal capsule and the paramedian tracts.,HP:0007204
+4,Abnormal,atrophied thalami,HP:0012695
+4,Abnormal,"restricted water diffusion with multifocal areas of necrotic appearance in the periventricular region and the centrum semiovale, bilaterally.",HP:0006970
+5,Abnormal,delay in fine motor and language domains,HP:0012758
+5,Abnormal,immature finger grasp,HP:0009381
+5,Abnormal,cannot feed himself or dress himself,HP:0031063
+5,Abnormal,bilateral clinodactyly,HP:0030084
+6,Abnormal,global developmental delay,HP:0001263
+6,Abnormal,nephrocalcinosis,HP:0000121
+6,Abnormal,bilateral cataract,HP:0000519
+6,Abnormal,proteinuria with normal renal function,HP:0000093
+6,Abnormal,G6PD and hepatic calcification,HP:0006559
+6,Abnormal,"sparse hair, fair hair, deep seated eyes, small eyes, hypotonia, hyperreflexia, reduced muscle mass",HP:0008070
+6,Abnormal,mild asymmetrical dilation of both lateral ventricles due to central atrophy,HP:0100960
+6,Abnormal,"hypocalcemia (0.61 mmol/L), hypomagnesemia (0.3 mmol/L), hypophosphatemia (6.7 mmol/L) and hypercalciuria",HP:0002150
+7,Abnormal,intellectual disability,HP:0001249
+7,Abnormal,ADHD,HP:0007018
+7,Abnormal,seizure disorder,HP:0001250
+7,Abnormal,global developmental delay that was mainly in cognitive functions with poor attention and hyperactivity,HP:0001263
+7,Abnormal,seizures that started at 6 years of age with semiology of a partial component,HP:0002349
+7,Abnormal,new episodes of dystonic movements,HP:0001332
+7,Abnormal,started to deteriorate clinically,HP:0002344
+7,Abnormal,dystonic symptoms were getting worse.,HP:0007166
+7,Abnormal,EEG was consistent with a partial seizure.,HP:0007359
+7,Abnormal,second MRI three years later showed bilateral tonsillar herniation.,HP:3000033
+8,Abnormal,language has always been delayed,HP:0000750
+8,Abnormal,gait was unstable,HP:0002317
+8,Abnormal,weight 18.7 kg (10th percentile),No Candidate Fit
+8,Abnormal,height 113.5 cm (3rd -5th percentile),HP:0004322
+9,Abnormal,focal seizures,HP:0007359
+9,Abnormal,global developmental delay,HP:0001263
+9,Abnormal,axial hypotonia,HP:0008936
+9,Abnormal,generalized brain atrophy,HP:0002283
+9,Abnormal,partial seizure,HP:0007359
+9,Abnormal,transient respiratory distress,HP:0002098
+9,Abnormal,questionable sepsis,HP:0040187
+9,Abnormal,persistent seizure,HP:0002133
+9,Abnormal,failure to extubate,HP:0005946
+9,Abnormal,poorly controlled epilepsy,HP:0001250
+9,Abnormal,microcephalic child,HP:0000252
+9,Abnormal,generalized spasticity,HP:0001257
+9,Abnormal,weight 8 kg (on the 3rd percentile),HP:0004325
+9,Abnormal,height 61 cm (<1st percentile),HP:0004322
+9,Abnormal,head circumference 41 cm (<1st percentile),HP:0000252
+9,Abnormal,bilateral diffusion restriction in the posterior limbs of the internal capsule,HP:0032615
+9,Abnormal,symmetric foci of diffusion restriction in the midbrain and the dorsal brainstem along the sensory white matter tracts,HP:0032615
+9,Abnormal,raised choline levels in the white matter,HP:0025047
+9,Abnormal,generalized encephalopathic state,HP:0200134
+10,Abnormal,global developmental delay,HP:0001263
+10,Abnormal,poor feeding,HP:0011968
+10,Abnormal,weakness,HP:0025406
+10,Abnormal,neonatal-onset hypotonia,HP:0001319
+10,Abnormal,hypotonia since birth,HP:0001319
+10,Abnormal,severe hypotonia,HP:0006829
+10,Abnormal,white matter abnormality,HP:0002500
+11,Abnormal,global developmental delay,HP:0001263
+11,Abnormal,nephrosis,HP:0000100
+11,Abnormal,plagiocephaly,HP:0001357
+11,Abnormal,open bite,HP:0010807
+11,Abnormal,areflexia,HP:0001284
+11,Abnormal,noted to be hypotonic shortly after birth,HP:0001252
+11,Abnormal,high CK,HP:0030234
+11,Abnormal,clinical diagnosis of merosin-deficient muscular dystrophy,HP:0030092
+11,Abnormal,motor and cognitive skills seem to be severely delayed,HP:0001263
+11,Abnormal,unable to sit unsupported,HP:0025336
+11,Abnormal,severe underweight,HP:0001525
+11,Abnormal,multiple contractures of hands and knees joints,HP:0002828
+11,Abnormal,severe scoliosis,HP:0002650
+11,Abnormal,one large caf au lait macule in the lower back,HP:0005605
+11,Abnormal,severe hypotonia,HP:0006829
+12,Abnormal,global developmental delay,HP:0001263
+12,Abnormal,congenital microcephaly,HP:0011451
+12,Abnormal,infantile spasms,HP:0012469
+12,Abnormal,seizures,HP:0001250
+12,Abnormal,thin upper lip vermilion,HP:0000219
+12,Abnormal,mild dysmorphic features,HP:0001999
+12,Abnormal,unable to sit and control his head.,HP:0002421
+12,Abnormal,cannot walk,HP:0002540
+12,Abnormal,speech is severely delayed.,HP:0006863
+12,Abnormal,dystonic posturing that is more prominent on the left side.,HP:0001332
+12,Abnormal,head circumference 31 cm (on the 3rd percentile).,HP:0011451
+12,Abnormal,head circumference at the age of 26 months was 42 cm (<3rd percentile).,HP:0000252
