@@ -2103,5 +2103,40 @@
   "added": "2026-11-24",
   "server_only": true,
   "status_reason": "Large model (564.8B): cannot test on the free Kaggle GPUs, server test needed"
+ },
+ {
+  "id": "akahsizrr-voltron-1-1-mini",
+  "name": "voltron-1.1-mini",
+  "size": "2.0B",
+  "params_b": 2.0,
+  "licence": "other",
+  "ollama_tag": "hf.co/mradermacher/voltron-1.1-mini-GGUF:Q4_K_M",
+  "hf": "Akahsizrr/voltron-1.1-mini",
+  "source": "scout",
+  "added": "2026-12-01"
+ },
+ {
+  "id": "fabriciocarraro-lfm3-1-7b-br",
+  "name": "LFM3-1.7B-BR",
+  "size": "1.7B",
+  "params_b": 1.7,
+  "licence": "other",
+  "ollama_tag": "hf.co/mradermacher/LFM3-1.7B-BR-GGUF:Q4_K_M",
+  "hf": "fabriciocarraro/LFM3-1.7B-BR",
+  "source": "scout",
+  "added": "2026-12-01"
+ },
+ {
+  "id": "generalreasoning-avalon-m1-mini",
+  "name": "Avalon-M1-Mini",
+  "size": "120.7B",
+  "params_b": 120.7,
+  "licence": "mit",
+  "ollama_tag": null,
+  "hf": "GeneralReasoning/Avalon-M1-Mini",
+  "source": "scout",
+  "added": "2026-12-01",
+  "server_only": true,
+  "status_reason": "Large model (120.7B): cannot test on the free Kaggle GPUs, server test needed"
  }
 ]
