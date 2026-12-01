@@ -2113,7 +2113,8 @@
   "ollama_tag": "hf.co/mradermacher/voltron-1.1-mini-GGUF:Q4_K_M",
   "hf": "Akahsizrr/voltron-1.1-mini",
   "source": "scout",
-  "added": "2026-12-01"
+  "added": "2026-12-01",
+  "status_reason": "In the queue for the benchmark"
  },
  {
   "id": "fabriciocarraro-lfm3-1-7b-br",
@@ -2124,7 +2125,8 @@
   "ollama_tag": "hf.co/mradermacher/LFM3-1.7B-BR-GGUF:Q4_K_M",
   "hf": "fabriciocarraro/LFM3-1.7B-BR",
   "source": "scout",
-  "added": "2026-12-01"
+  "added": "2026-12-01",
+  "status_reason": "In the queue for the benchmark"
  },
  {
   "id": "generalreasoning-avalon-m1-mini",
