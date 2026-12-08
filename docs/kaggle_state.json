@@ -1,11 +1,9 @@
 {
- "pending": false,
- "started": "2026-12-01T03:54:43Z",
- "queued": 4,
+ "pending": true,
+ "started": "2026-12-08T03:00:51Z",
+ "queued": 2,
  "models": [
-  "ibm-granite-granite-4-2-8b",
-  "klein-ml-kv1-1-2b",
-  "akahsizrr-voltron-1-1-mini",
-  "fabriciocarraro-lfm3-1-7b-br"
+  "nvidia-nvidia-nemotron-3-5-bolt-e2b-bf16",
+  "lythri-lythri-gala-7b"
  ]
 }

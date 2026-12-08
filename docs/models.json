@@ -813,7 +813,7 @@
   "hf": "Aleph-Alpha/Kolibri-1",
   "source": "scout",
   "added": "2026-11-02",
-  "status_reason": "Not screened: needs review: Aleph-Alpha/Kolibri-1 -> Aleph-Alpha/Kolibri-1-BF16 names no base model and its developer is not on the approved list; read its card, then add the developer to APPROVED_ORGS or the repo to REVIEWED in bench/compliance.py",
+  "status_reason": "Not screened: needs review: Aleph-Alpha/Kolibri-1 -> Aleph-Alpha/Bienenelfe-1-BF16 names no base model and its developer is not on the approved list; read its card, then add the developer to APPROVED_ORGS or the repo to REVIEWED in bench/compliance.py",
   "blocked": "needs review: Aleph-Alpha/Kolibri-1 -> Aleph-Alpha/Bienenelfe-1-BF16 names no base model and its developer is not on the approved list; read its card, then add the developer to APPROVED_ORGS or the repo to REVIEWED in bench/compliance.py"
  },
  {
@@ -2323,7 +2323,8 @@
   "ollama_tag": "hf.co/mradermacher/NVIDIA-Nemotron-3.5-Bolt-E2B-BF16-GGUF:Q4_K_M",
   "hf": "nvidia/NVIDIA-Nemotron-3.5-Bolt-E2B-BF16",
   "source": "scout",
-  "added": "2026-12-08"
+  "added": "2026-12-08",
+  "status_reason": "In the queue for the benchmark"
  },
  {
   "id": "lythri-lythri-gala-7b",
@@ -2334,6 +2335,7 @@
   "ollama_tag": "hf.co/Lythri/Lythri-Gala-7B-GGUF:Q4_K_M",
   "hf": "Lythri/Lythri-Gala-7B",
   "source": "scout",
-  "added": "2026-12-08"
+  "added": "2026-12-08",
+  "status_reason": "In the queue for the benchmark"
  }
 ]
