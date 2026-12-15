@@ -2337,5 +2337,60 @@
   "source": "scout",
   "added": "2026-12-08",
   "status_reason": "In the queue for the benchmark"
+ },
+ {
+  "id": "google-cellgemma-e4b",
+  "name": "cellgemma-e4b",
+  "size": "7.7B",
+  "params_b": 7.7,
+  "licence": "apache-2.0",
+  "ollama_tag": "hf.co/mradermacher/cellgemma-e4b-GGUF:Q4_K_M",
+  "hf": "google/cellgemma-e4b",
+  "source": "scout",
+  "added": "2026-12-15"
+ },
+ {
+  "id": "akahsizrr-voltron-1-3-mini",
+  "name": "voltron-1.3-mini",
+  "size": "2.0B",
+  "params_b": 2.0,
+  "licence": "other",
+  "ollama_tag": "hf.co/mradermacher/voltron-1.3-mini-GGUF:Q4_K_M",
+  "hf": "Akahsizrr/voltron-1.3-mini",
+  "source": "scout",
+  "added": "2026-12-15"
+ },
+ {
+  "id": "mincofficial-minico-m2-1-7b",
+  "name": "Minico-M2-1.7B",
+  "size": "1.7B",
+  "params_b": 1.7,
+  "licence": "other",
+  "ollama_tag": "hf.co/Mincofficial/Minico-M2-1.7B-GGUF:Q4_K_M",
+  "hf": "Mincofficial/Minico-M2-1.7B",
+  "source": "scout",
+  "added": "2026-12-15"
+ },
+ {
+  "id": "akahsizrr-voltron-1-2-mini",
+  "name": "voltron-1.2-mini",
+  "size": "2.0B",
+  "params_b": 2.0,
+  "licence": "other",
+  "ollama_tag": "hf.co/mradermacher/voltron-1.2-mini-GGUF:Q4_K_M",
+  "hf": "Akahsizrr/voltron-1.2-mini",
+  "source": "scout",
+  "added": "2026-12-15"
+ },
+ {
+  "id": "ego-ai-gemma-4-31b-persona-voice",
+  "name": "Gemma-4-31B-Persona-Voice",
+  "size": "31.3B",
+  "params_b": 31.3,
+  "licence": "apache-2.0",
+  "ollama_tag": "hf.co/ego-ai/Gemma-4-31B-Persona-Voice-GGUF:Q4_K_M",
+  "hf": "ego-ai/Gemma-4-31B-Persona-Voice",
+  "source": "scout",
+  "added": "2026-12-15"
  }
 ]

@@ -1,9 +1,9 @@
 {
- "generated": "2026-12-08T03:00:00+00:00",
- "kept": 10,
- "blocked": 14,
- "needs_review": 17,
- "dropped": 159,
+ "generated": "2026-12-15T10:51:06+00:00",
+ "kept": 7,
+ "blocked": 12,
+ "needs_review": 18,
+ "dropped": 163,
  "skipped": 0,
  "next_step": "Not reviewed. A person reads each card: purpose, thinking switch, system prompt, medical evaluation.",
  "candidates": [
@@ -11,22 +11,22 @@
    "id": "google/cellgemma-e4b",
    "params_b": 7.7,
    "licence": "apache-2.0",
-   "days_since_update": 6,
-   "downloads": 16530,
-   "likes": 717,
+   "days_since_update": 13,
+   "downloads": 26741,
+   "likes": 985,
    "card": "https://huggingface.co/google/cellgemma-e4b",
-   "suggested_tag": null,
-   "tag_note": "No GGUF version found from the model's own publisher or the 7 community publishers we search",
-   "status": "no_gguf",
-   "reason": "No GGUF version found from the model's own publisher or the 7 community publishers we search"
+   "suggested_tag": "hf.co/mradermacher/cellgemma-e4b-GGUF:Q4_K_M",
+   "tag_note": null,
+   "status": "added",
+   "reason": "Added to the list; the benchmark tests it on the next run"
   },
   {
    "id": "LiquidAI/LFM3-1.7B",
    "params_b": 1.7,
    "licence": "other",
-   "days_since_update": 5,
-   "downloads": 149974,
-   "likes": 1409,
+   "days_since_update": 12,
+   "downloads": 155967,
+   "likes": 1456,
    "card": "https://huggingface.co/LiquidAI/LFM3-1.7B",
    "suggested_tag": "hf.co/LiquidAI/LFM3-1.7B-GGUF:Q4_K_M",
    "tag_note": null,
@@ -34,158 +34,111 @@
    "reason": null
   },
   {
+   "id": "Akahsizrr/voltron-1.3-mini",
+   "params_b": 2.0,
+   "licence": "other",
+   "days_since_update": 2,
+   "downloads": 270,
+   "likes": 24,
+   "card": "https://huggingface.co/Akahsizrr/voltron-1.3-mini",
+   "suggested_tag": "hf.co/mradermacher/voltron-1.3-mini-GGUF:Q4_K_M",
+   "tag_note": null,
+   "status": "added",
+   "reason": "Added to the list; the benchmark tests it on the next run"
+  },
+  {
+   "id": "Mincofficial/Minico-M2-1.7B",
+   "params_b": 1.7,
+   "licence": "other",
+   "days_since_update": 2,
+   "downloads": 95,
+   "likes": 20,
+   "card": "https://huggingface.co/Mincofficial/Minico-M2-1.7B",
+   "suggested_tag": "hf.co/Mincofficial/Minico-M2-1.7B-GGUF:Q4_K_M",
+   "tag_note": null,
+   "status": "added",
+   "reason": "Added to the list; the benchmark tests it on the next run"
+  },
+  {
    "id": "Akahsizrr/voltron-1.2-mini",
    "params_b": 2.0,
    "licence": "other",
-   "days_since_update": 1,
-   "downloads": 187,
-   "likes": 19,
-   "card": "https://huggingface.co/Akahsizrr/voltron-1.2-mini",
-   "suggested_tag": null,
-   "tag_note": "No GGUF version found from the model's own publisher or the 7 community publishers we search",
-   "status": "no_gguf",
-   "reason": "No GGUF version found from the model's own publisher or the 7 community publishers we search"
-  },
-  {
-   "id": "nvidia/NVIDIA-Nemotron-3.5-Bolt-E2B-BF16",
-   "params_b": 5.1,
-   "licence": "other",
-   "days_since_update": 3,
-   "downloads": 963,
-   "likes": 13,
-   "card": "https://huggingface.co/nvidia/NVIDIA-Nemotron-3.5-Bolt-E2B-BF16",
-   "suggested_tag": "hf.co/mradermacher/NVIDIA-Nemotron-3.5-Bolt-E2B-BF16-GGUF:Q4_K_M",
-   "tag_note": null,
-   "status": "added",
-   "reason": "Added to the list; the benchmark tests it on the next run"
-  },
-  {
-   "id": "MemTensor/MemT-1.0-Pro",
-   "params_b": 564.8,
-   "licence": "other",
-   "days_since_update": 16,
-   "downloads": 3501,
-   "likes": 130,
-   "card": "https://huggingface.co/MemTensor/MemT-1.0-Pro",
-   "suggested_tag": null,
-   "tag_note": "No GGUF version found from the model's own publisher or the 7 community publishers we search",
-   "status": "in_list",
-   "reason": null
-  },
-  {
-   "id": "fabriciocarraro/LFM3-1.7B-BR",
-   "params_b": 1.7,
-   "licence": "other",
-   "days_since_update": 6,
-   "downloads": 1049,
+   "days_since_update": 8,
+   "downloads": 1129,
    "likes": 29,
-   "card": "https://huggingface.co/fabriciocarraro/LFM3-1.7B-BR",
-   "suggested_tag": "hf.co/mradermacher/LFM3-1.7B-BR-GGUF:Q4_K_M",
-   "tag_note": null,
-   "status": "in_list",
-   "reason": null
-  },
-  {
-   "id": "Lythri/Lythri-Gala-7B",
-   "params_b": 7.5,
-   "licence": "apache-2.0",
-   "days_since_update": 2,
-   "downloads": 823,
-   "likes": 13,
-   "card": "https://huggingface.co/Lythri/Lythri-Gala-7B",
-   "suggested_tag": "hf.co/Lythri/Lythri-Gala-7B-GGUF:Q4_K_M",
+   "card": "https://huggingface.co/Akahsizrr/voltron-1.2-mini",
+   "suggested_tag": "hf.co/mradermacher/voltron-1.2-mini-GGUF:Q4_K_M",
    "tag_note": null,
    "status": "added",
    "reason": "Added to the list; the benchmark tests it on the next run"
   },
   {
-   "id": "ibm-granite/granite-4.2-8b",
-   "params_b": 8.8,
+   "id": "ego-ai/Gemma-4-31B-Persona-Voice",
+   "params_b": 31.3,
    "licence": "apache-2.0",
-   "days_since_update": 48,
-   "downloads": 55568,
-   "likes": 137,
-   "card": "https://huggingface.co/ibm-granite/granite-4.2-8b",
-   "suggested_tag": "hf.co/ibm-granite/granite-4.2-8b-GGUF:Q4_K_M",
+   "days_since_update": 3,
+   "downloads": 396,
+   "likes": 9,
+   "card": "https://huggingface.co/ego-ai/Gemma-4-31B-Persona-Voice",
+   "suggested_tag": "hf.co/ego-ai/Gemma-4-31B-Persona-Voice-GGUF:Q4_K_M",
+   "tag_note": null,
+   "status": "added",
+   "reason": "Added to the list; the benchmark tests it on the next run"
+  },
+  {
+   "id": "LiquidAI/LFM2.5-24B-A2B",
+   "params_b": 24.0,
+   "licence": "other",
+   "days_since_update": 41,
+   "downloads": 17835,
+   "likes": 614,
+   "card": "https://huggingface.co/LiquidAI/LFM2.5-24B-A2B",
+   "suggested_tag": "hf.co/LiquidAI/LFM2.5-24B-A2B-GGUF:Q4_K_M",
    "tag_note": null,
    "status": "in_list",
    "reason": null
-  },
-  {
-   "id": "nvidia/NVIDIA-Nemotron-Labs-Dory1.0-4B-BF16",
-   "params_b": 4.0,
-   "licence": "other",
-   "days_since_update": 24,
-   "downloads": 12788,
-   "likes": 297,
-   "card": "https://huggingface.co/nvidia/NVIDIA-Nemotron-Labs-Dory1.0-4B-BF16",
-   "suggested_tag": null,
-   "tag_note": "No GGUF version found from the model's own publisher or the 7 community publishers we search",
-   "status": "no_gguf",
-   "reason": "No GGUF version found from the model's own publisher or the 7 community publishers we search"
-  },
-  {
-   "id": "microsoft/Aion-1.0-Instruct-2.3B",
-   "params_b": 2.3,
-   "licence": "mit",
-   "days_since_update": 4,
-   "downloads": 11706,
-   "likes": 172,
-   "card": "https://huggingface.co/microsoft/Aion-1.0-Instruct-2.3B",
-   "suggested_tag": null,
-   "tag_note": "No GGUF version found from the model's own publisher or the 7 community publishers we search",
-   "status": "no_gguf",
-   "reason": "No GGUF version found from the model's own publisher or the 7 community publishers we search"
   }
  ],
  "blocked_models": [
   {
+   "id": "Nanbeige/Nanbeige4.3-3B",
+   "params_b": 4.2,
+   "licence": "apache-2.0",
+   "days_since_update": 4,
+   "card": "https://huggingface.co/Nanbeige/Nanbeige4.3-3B",
+   "blocked": "needs review: Nanbeige/Nanbeige4.3-3B -> Nanbeige/Nanbeige4.2-3B -> Nanbeige/Nanbeige4.2-3B-Base names no base model and its developer is not on the approved list; read its card, then add the developer to APPROVED_ORGS or the repo to REVIEWED in bench/compliance.py"
+  },
+  {
+   "id": "Zyphra/ZAYA1.5-8B-Diffusion",
+   "params_b": 9.5,
+   "licence": "apache-2.0",
+   "days_since_update": 4,
+   "card": "https://huggingface.co/Zyphra/ZAYA1.5-8B-Diffusion",
+   "blocked": "needs review: Zyphra/ZAYA1.5-8B-Diffusion names no base model and its developer is not on the approved list; read its card, then add the developer to APPROVED_ORGS or the repo to REVIEWED in bench/compliance.py"
+  },
+  {
    "id": "openbmb/MiniCPM5-15B-A2.5B",
    "params_b": 15.0,
    "licence": "apache-2.0",
-   "days_since_update": 4,
+   "days_since_update": 1,
    "card": "https://huggingface.co/openbmb/MiniCPM5-15B-A2.5B",
    "blocked": "needs review: openbmb/MiniCPM5-15B-A2.5B names no base model and its developer is not on the approved list; read its card, then add the developer to APPROVED_ORGS or the repo to REVIEWED in bench/compliance.py"
   },
   {
-   "id": "RecursiveSI/flint-v1.1",
-   "params_b": 39.8,
+   "id": "Aleph-Alpha/Bienenelfe-Mini",
+   "params_b": 11.9,
    "licence": "apache-2.0",
-   "days_since_update": 5,
-   "card": "https://huggingface.co/RecursiveSI/flint-v1.1",
-   "blocked": "needs review: RecursiveSI/flint-v1.1 names no base model and its developer is not on the approved list; read its card, then add the developer to APPROVED_ORGS or the repo to REVIEWED in bench/compliance.py"
+   "days_since_update": 3,
+   "card": "https://huggingface.co/Aleph-Alpha/Bienenelfe-Mini",
+   "blocked": "needs review: Aleph-Alpha/Bienenelfe-Mini names no base model and its developer is not on the approved list; read its card, then add the developer to APPROVED_ORGS or the repo to REVIEWED in bench/compliance.py"
   },
   {
-   "id": "XHToken/Spark-X2.6-4B",
-   "params_b": 4.1,
-   "licence": "apache-2.0",
-   "days_since_update": 0,
-   "card": "https://huggingface.co/XHToken/Spark-X2.6-4B",
-   "blocked": "needs review: XHToken/Spark-X2.6-4B -> XHToken/Spark-X2.6-4B-Base names no base model and its developer is not on the approved list; read its card, then add the developer to APPROVED_ORGS or the repo to REVIEWED in bench/compliance.py"
-  },
-  {
-   "id": "soketlabs/EKA-1",
-   "params_b": 26.3,
-   "licence": "apache-2.0",
-   "days_since_update": 0,
-   "card": "https://huggingface.co/soketlabs/EKA-1",
-   "blocked": "needs review: soketlabs/EKA-1 names no base model and its developer is not on the approved list; read its card, then add the developer to APPROVED_ORGS or the repo to REVIEWED in bench/compliance.py"
-  },
-  {
-   "id": "Aleph-Alpha/Bienenelfe-1.1",
-   "params_b": 75.1,
-   "licence": "apache-2.0",
-   "days_since_update": 4,
-   "card": "https://huggingface.co/Aleph-Alpha/Bienenelfe-1.1",
-   "blocked": "needs review: Aleph-Alpha/Bienenelfe-1.1 names no base model and its developer is not on the approved list; read its card, then add the developer to APPROVED_ORGS or the repo to REVIEWED in bench/compliance.py"
-  },
-  {
-   "id": "Recension/Coatl-1",
-   "params_b": 2.9,
-   "licence": "apache-2.0",
-   "days_since_update": 5,
-   "card": "https://huggingface.co/Recension/Coatl-1",
-   "blocked": "needs review: Recension/Coatl-1 names no base model and its developer is not on the approved list; read its card, then add the developer to APPROVED_ORGS or the repo to REVIEWED in bench/compliance.py"
+   "id": "internlm/Sage-Evolve-35B",
+   "params_b": 36.0,
+   "licence": "mit",
+   "days_since_update": 6,
+   "card": "https://huggingface.co/internlm/Sage-Evolve-35B",
+   "blocked": "needs review: internlm/Sage-Evolve-35B names no base model and its developer is not on the approved list; read its card, then add the developer to APPROVED_ORGS or the repo to REVIEWED in bench/compliance.py"
   },
   {
    "id": "rwb-ai/BerryLM-OS",
@@ -196,84 +149,100 @@
    "blocked": "needs review: rwb-ai/BerryLM-OS names no base model and its developer is not on the approved list; read its card, then add the developer to APPROVED_ORGS or the repo to REVIEWED in bench/compliance.py"
   },
   {
-   "id": "openbmb/MiniCPM5-2B",
-   "params_b": 2.5,
-   "licence": "apache-2.0",
-   "days_since_update": 28,
-   "card": "https://huggingface.co/openbmb/MiniCPM5-2B",
-   "blocked": "needs review: openbmb/MiniCPM5-2B names no base model and its developer is not on the approved list; read its card, then add the developer to APPROVED_ORGS or the repo to REVIEWED in bench/compliance.py"
-  },
-  {
-   "id": "openbmb/MiniCPM5-15B-A2.5B-SFT",
-   "params_b": 15.0,
-   "licence": "apache-2.0",
-   "days_since_update": 4,
-   "card": "https://huggingface.co/openbmb/MiniCPM5-15B-A2.5B-SFT",
-   "blocked": "needs review: openbmb/MiniCPM5-15B-A2.5B-SFT names no base model and its developer is not on the approved list; read its card, then add the developer to APPROVED_ORGS or the repo to REVIEWED in bench/compliance.py"
-  },
-  {
-   "id": "KRAFTON/Raon-1-mini",
-   "params_b": 28.8,
-   "licence": "apache-2.0",
-   "days_since_update": 10,
-   "card": "https://huggingface.co/KRAFTON/Raon-1-mini",
-   "blocked": "needs review: KRAFTON/Raon-1-mini names no base model and its developer is not on the approved list; read its card, then add the developer to APPROVED_ORGS or the repo to REVIEWED in bench/compliance.py"
-  },
-  {
-   "id": "XingChen-AGI/Xing4.1-Preview",
-   "params_b": 286.5,
-   "licence": "apache-2.0",
-   "days_since_update": 7,
-   "card": "https://huggingface.co/XingChen-AGI/Xing4.1-Preview",
-   "blocked": "needs review: XingChen-AGI/Xing4.1-Preview names no base model and its developer is not on the approved list; read its card, then add the developer to APPROVED_ORGS or the repo to REVIEWED in bench/compliance.py"
-  },
-  {
    "id": "Nanbeige/Nanbeige4.3-33B",
    "params_b": 33.1,
    "licence": "apache-2.0",
-   "days_since_update": 41,
+   "days_since_update": 48,
    "card": "https://huggingface.co/Nanbeige/Nanbeige4.3-33B",
    "blocked": "needs review: Nanbeige/Nanbeige4.3-33B -> Nanbeige/Nanbeige4.3-33B-Base names no base model and its developer is not on the approved list; read its card, then add the developer to APPROVED_ORGS or the repo to REVIEWED in bench/compliance.py"
   },
   {
-   "id": "ai-sage/GigaChat4-37B-A4B",
-   "params_b": 38.3,
-   "licence": "other",
-   "days_since_update": 5,
-   "card": "https://huggingface.co/ai-sage/GigaChat4-37B-A4B",
-   "blocked": "needs review: ai-sage/GigaChat4-37B-A4B -> ai-sage/GigaChat4-37B-A4B-bf16 -> ai-sage/GigaChat4-37B-A4B-base names no base model and its developer is not on the approved list; read its card, then add the developer to APPROVED_ORGS or the repo to REVIEWED in bench/compliance.py"
-  },
-  {
-   "id": "reflection/Beam-1.0-501B-A23B",
-   "params_b": 501.3,
+   "id": "Teriminal-RSI/Terminal-RSI-27B",
+   "params_b": 27.8,
    "licence": "apache-2.0",
-   "days_since_update": 7,
-   "card": "https://huggingface.co/reflection/Beam-1.0-501B-A23B",
-   "blocked": "needs review: reflection/Beam-1.0-501B-A23B names no base model and its developer is not on the approved list; read its card, then add the developer to APPROVED_ORGS or the repo to REVIEWED in bench/compliance.py"
+   "days_since_update": 55,
+   "card": "https://huggingface.co/Teriminal-RSI/Terminal-RSI-27B",
+   "blocked": "needs review: Teriminal-RSI/Terminal-RSI-27B names no base model and its developer is not on the approved list; read its card, then add the developer to APPROVED_ORGS or the repo to REVIEWED in bench/compliance.py"
   },
   {
-   "id": "RecursiveSI/flint",
+   "id": "RecursiveSI/flint-v1.1",
    "params_b": 39.8,
    "licence": "apache-2.0",
-   "days_since_update": 47,
-   "card": "https://huggingface.co/RecursiveSI/flint",
-   "blocked": "needs review: RecursiveSI/flint names no base model and its developer is not on the approved list; read its card, then add the developer to APPROVED_ORGS or the repo to REVIEWED in bench/compliance.py"
+   "days_since_update": 12,
+   "card": "https://huggingface.co/RecursiveSI/flint-v1.1",
+   "blocked": "needs review: RecursiveSI/flint-v1.1 names no base model and its developer is not on the approved list; read its card, then add the developer to APPROVED_ORGS or the repo to REVIEWED in bench/compliance.py"
   },
   {
-   "id": "KRAFTON/Raon-1-nano",
-   "params_b": 3.5,
+   "id": "FINAL-Bench/Darwin-35B-ZTC-ColdWeight",
+   "params_b": 56.8,
    "licence": "apache-2.0",
-   "days_since_update": 10,
-   "card": "https://huggingface.co/KRAFTON/Raon-1-nano",
-   "blocked": "needs review: KRAFTON/Raon-1-nano names no base model and its developer is not on the approved list; read its card, then add the developer to APPROVED_ORGS or the repo to REVIEWED in bench/compliance.py"
+   "days_since_update": 1,
+   "card": "https://huggingface.co/FINAL-Bench/Darwin-35B-ZTC-ColdWeight",
+   "blocked": "needs review: FINAL-Bench/Darwin-35B-ZTC-ColdWeight names no base model and its developer is not on the approved list; read its card, then add the developer to APPROVED_ORGS or the repo to REVIEWED in bench/compliance.py"
+  },
+  {
+   "id": "XHToken/Spark-X2.6-4B",
+   "params_b": 4.1,
+   "licence": "apache-2.0",
+   "days_since_update": 0,
+   "card": "https://huggingface.co/XHToken/Spark-X2.6-4B",
+   "blocked": "needs review: XHToken/Spark-X2.6-4B -> XHToken/Spark-X2.6-4B-Base names no base model and its developer is not on the approved list; read its card, then add the developer to APPROVED_ORGS or the repo to REVIEWED in bench/compliance.py"
+  },
+  {
+   "id": "nex-agi/Nex-N3-266B-Phase3",
+   "params_b": 265.4,
+   "licence": "apache-2.0",
+   "days_since_update": 0,
+   "card": "https://huggingface.co/nex-agi/Nex-N3-266B-Phase3",
+   "blocked": "needs review: nex-agi/Nex-N3-266B-Phase3 names no base model and its developer is not on the approved list; read its card, then add the developer to APPROVED_ORGS or the repo to REVIEWED in bench/compliance.py"
+  },
+  {
+   "id": "InfiX-ai/InfiX-V1-preview",
+   "params_b": 210.6,
+   "licence": "mit",
+   "days_since_update": 4,
+   "card": "https://huggingface.co/InfiX-ai/InfiX-V1-preview",
+   "blocked": "needs review: InfiX-ai/InfiX-V1-preview -> InfiX-ai/InfiX-V1-base names no base model and its developer is not on the approved list; read its card, then add the developer to APPROVED_ORGS or the repo to REVIEWED in bench/compliance.py"
+  },
+  {
+   "id": "merterbak/Kivilcim-Bilge-9B-Instruct-TR",
+   "params_b": 9.0,
+   "licence": "other",
+   "days_since_update": 0,
+   "card": "https://huggingface.co/merterbak/Kivilcim-Bilge-9B-Instruct-TR",
+   "blocked": "needs review: merterbak/Kivilcim-Bilge-9B-Instruct-TR -> BILGEM-AI/Bilge-9B-base names no base model and its developer is not on the approved list; read its card, then add the developer to APPROVED_ORGS or the repo to REVIEWED in bench/compliance.py"
   },
   {
    "id": "speakleash/Bielik-11B-v3.2-Instruct",
    "params_b": 11.2,
    "licence": "apache-2.0",
-   "days_since_update": 9,
+   "days_since_update": 7,
    "card": "https://huggingface.co/speakleash/Bielik-11B-v3.2-Instruct",
    "blocked": "needs review: speakleash/Bielik-11B-v3.2-Instruct -> speakleash/Bielik-11B-v3-Base-20250730 names no base model and its developer is not on the approved list; read its card, then add the developer to APPROVED_ORGS or the repo to REVIEWED in bench/compliance.py"
+  },
+  {
+   "id": "Nanbeige/Nanbeige4.3-3B-INT8",
+   "params_b": 4.2,
+   "licence": "apache-2.0",
+   "days_since_update": 5,
+   "card": "https://huggingface.co/Nanbeige/Nanbeige4.3-3B-INT8",
+   "blocked": "needs review: Nanbeige/Nanbeige4.3-3B-INT8 -> Nanbeige/Nanbeige4.3-3B -> Nanbeige/Nanbeige4.2-3B -> Nanbeige/Nanbeige4.2-3B-Base names no base model and its developer is not on the approved list; read its card, then add the developer to APPROVED_ORGS or the repo to REVIEWED in bench/compliance.py"
+  },
+  {
+   "id": "openbmb/MiniCPM5-2B",
+   "params_b": 2.5,
+   "licence": "apache-2.0",
+   "days_since_update": 36,
+   "card": "https://huggingface.co/openbmb/MiniCPM5-2B",
+   "blocked": "needs review: openbmb/MiniCPM5-2B names no base model and its developer is not on the approved list; read its card, then add the developer to APPROVED_ORGS or the repo to REVIEWED in bench/compliance.py"
+  },
+  {
+   "id": "reflection/Beam-1.0-501B-A23B",
+   "params_b": 501.3,
+   "licence": "apache-2.0",
+   "days_since_update": 5,
+   "card": "https://huggingface.co/reflection/Beam-1.0-501B-A23B",
+   "blocked": "needs review: reflection/Beam-1.0-501B-A23B names no base model and its developer is not on the approved list; read its card, then add the developer to APPROVED_ORGS or the repo to REVIEWED in bench/compliance.py"
   }
  ],
  "limits": {
