@@ -1,9 +1,13 @@
 {
- "pending": false,
- "started": "2026-12-08T03:00:51Z",
- "queued": 2,
+ "pending": true,
+ "started": "2026-12-15T10:52:14Z",
+ "queued": 6,
  "models": [
   "nvidia-nvidia-nemotron-3-5-bolt-e2b-bf16",
-  "lythri-lythri-gala-7b"
+  "lythri-lythri-gala-7b",
+  "google-cellgemma-e4b",
+  "akahsizrr-voltron-1-3-mini",
+  "mincofficial-minico-m2-1-7b",
+  "akahsizrr-voltron-1-2-mini"
  ]
 }
