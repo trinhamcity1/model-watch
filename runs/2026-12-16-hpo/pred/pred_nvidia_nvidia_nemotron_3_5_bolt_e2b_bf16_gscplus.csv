@@ -1,0 +1,133 @@
+Patient ID,Category,Phenotype name,HPO ID
+1,Abnormal,Schwannomas in the skin are frequently observed in neurofibromatosis 2 patients,HP:0009593
+1,Abnormal,"In about one-quarter of the cases, skin tumors are the first clinical symptoms of this disease",HP:0008069
+1,Abnormal,we examined 40 skin tumors (36 schwannomas and four neurofibromas) from 20 neurofibromatosis 2 patients for NF2 mutations and allelic loss,HP:0001067
+1,Abnormal,NF2 mutations have been identified in blood from 15 (75%) of the 20 patients,No Candidate Fit
+1,Abnormal,We found NF2 mutations in five (13%) and NF2 allelic loss in 18 (45%) of the 40 analyzed tumors,No Candidate Fit
+1,Abnormal,Genetic alterations (allelic loss or mutation) were thus found in 50 (63%) out of the total of 80 examined alleles,HP:0001442
+1,Abnormal,"In 17 (43%) tumors, alterations were found on both NF2 alleles",HP:0007524
+1,Abnormal,loss of functional NF2 gene product is also the critical event in the development of skin schwannomas,HP:0009593
+1,Abnormal,the detection rate of constitutional mutations was higher in patients with skin tumors (65%) than in patients without skin tumors (40%),HP:0008069
+2,Abnormal,microcephaly,HP:0000252
+2,Abnormal,hypopigmentation,HP:0001010
+2,Abnormal,seizures,HP:0001250
+2,Abnormal,severe neurobehavioural disorder,HP:0010864
+2,Abnormal,severe developmental delay and/or mental retardation,HP:0011344
+2,Abnormal,profound speech impairment,HP:0000750
+2,Abnormal,a movement and balance disorder,HP:0002141
+2,Abnormal,AS specific behaviour typified by an easily excitable personality with an inappropriately happy affect,HP:5200323
+2,Abnormal,differences in body mass index,HP:0045081
+2,Abnormal,differences in head circumference,HP:0000240
+2,Abnormal,differences in seizure activity,HP:0001250
+3,Abnormal,severe mental retardation,HP:0010864
+3,Abnormal,epilepsy,HP:0001250
+3,Abnormal,status epilepticus,HP:0002133
+3,Abnormal,speech disorder,HP:0000750
+3,Abnormal,stereotyped jerky movements,HP:0000733
+3,Abnormal,peculiar behavioral profile,HP:0000708
+3,Abnormal,suggestive electroencephalographic patterns,HP:0002353
+3,Abnormal,generalized epilepsy,HP:0001250
+3,Abnormal,partial epilepsy,HP:0007359
+3,Abnormal,atypical absences,HP:0007270
+3,Abnormal,myoclonic and tonic-clonic seizures,HP:0032795
+3,Abnormal,history of daily seizures,HP:0033349
+3,Abnormal,disabling seizures,HP:0033052
+3,Abnormal,multiple seizure types,HP:0001250
+3,Abnormal,history of refractory epilepsy,HP:0031375
+3,Abnormal,epilepsy with early onset,HP:0011152
+3,Abnormal,stereotyped electroclinical profile,HP:0010857
+4,Abnormal,global developmental delay,HP:0001263
+4,Abnormal,ataxia,HP:0001251
+4,Abnormal,seizures,HP:0001250
+4,Abnormal,microcephaly,HP:0000252
+4,Abnormal,prominent jaw,HP:0000303
+4,Abnormal,wide mouth,HP:0000154
+4,Abnormal,pointed chin,HP:0000307
+4,Abnormal,Tongue thrusting,HP:0100703
+4,Abnormal,episodes of paroxysmal laughter,HP:0000749
+4,Abnormal,"wide based, ataxic gait",HP:0002066
+4,Abnormal,frequent jerky limb movements,HP:0045084
+4,Abnormal,flapping of the hands,HP:0100023
+4,Abnormal,Tone is variable in the limbs,HP:0003808
+5,Abnormal,bilateral acoustic neuromas,HP:0009589
+5,Abnormal,"multiple central nervous system tumors of various types--mainly, bilateral acoustic neuromas",HP:0009589
+5,Abnormal,Intracranial nontumoral calcifications were present in most patients,HP:0430048
+5,Abnormal,None of the patients met the diagnostic criteria for neurofibromatosis 1,HP:0001067
+5,Abnormal,Meningiomas and ependymomas were more common among the young patients,HP:0002888
+6,Abnormal,severe mental retardation,HP:0010864
+6,Abnormal,seizures,HP:0001250
+6,Abnormal,ataxia-like incoordination,HP:0001251
+6,Abnormal,deletion of the proximal long arm of chromosome 15,No Candidate Fit
+6,Abnormal,mild hypertelorism,HP:0000316
+7,Abnormal,cataracts,HP:0000518
+7,Abnormal,"posterior subcapsular or capsular, cortical, or mixed lens opacities",HP:0007787
+7,Abnormal,retinal hamartomas,HP:0009594
+7,Abnormal,developmental abnormalities of the eye,HP:0000478
+7,Abnormal,ocular motor deficits,HP:0000496
+7,Abnormal,plaque-like posterior subcapsular or capsular cataract and cortical cataract,HP:0007787
+8,Abnormal,myoclonic status epilepticus,HP:0032667
+8,Abnormal,vomiting,HP:0002013
+8,Abnormal,movement problems,HP:0100022
+8,Abnormal,long-lasting periods of jerky movements,HP:5200300
+8,Abnormal,partial seizures with eye deviation and vomiting,HP:0007359
+8,Abnormal,eye deviation,HP:0000486
+8,Abnormal,ataxia is a constant symptom in Angelman's syndrome,HP:0002470
+8,Abnormal,transient myoclonic status epilepticus,HP:0032667
+8,Abnormal,prominent occipital involvement,HP:0012294
+8,Abnormal,jerky ones,HP:0001336
+9,Abnormal,severe mental retardation,HP:0010864
+9,Abnormal,abnormal EEG,HP:0002353
+9,Abnormal,Angelman syndrome (AS),HP:0007616
+9,Abnormal,DNA deletion involving chromosome 15(q11-13),No Candidate Fit
+9,Abnormal,ataxic,HP:0001251
+9,Abnormal,severely retarded,HP:0010864
+9,Abnormal,lacking recognisable speech,HP:0002546
+9,Abnormal,HC at birth was skewed in distribution,HP:0020305
+9,Abnormal,62 center dot 5% at the 10th centile,No Candidate Fit
+9,Abnormal,15 had poor postnatal head growth,HP:6001484
+9,Abnormal,Short stature was not invariable,HP:0003502
+9,Abnormal,5/26 (19%) were on or above the 50th centile,No Candidate Fit
+9,Abnormal,Hypotonia at birth was recorded in 15/24 (63%),HP:0001319
+9,Abnormal,neonatal feeding difficulties were recorded in 20/26 (77%),HP:0011968
+9,Abnormal,Epilepsy was present in 26/27 (96%),HP:0001250
+9,Abnormal,onset by the third year of life in 20 patients (83%),No Candidate Fit
+9,Abnormal,Improvement in epilepsy was reported in 11/16 patients (69%) with age,HP:0025254
+9,Abnormal,An abnormal EEG was reported in 25/25 patients,HP:0002353
+9,Abnormal,Hypopigmentation was present in 19/26 (73%),HP:0001010
+9,Abnormal,One patient had oculocutaneous albinism,HP:0001107
+9,Abnormal,Five patients could not walk independently,No Candidate Fit
+9,Abnormal,Disrupted sleep patterns were present in 18/21 patients (86%),HP:0002360
+9,Abnormal,improvement in 9/12 patients (75%) over 10 years of age,HP:0025254
+9,Abnormal,ataxic movements,HP:0001251
+9,Abnormal,absent language,HP:0001344
+9,Abnormal,"large, wide mouth",HP:0000154
+10,Abnormal,severe intellectual disability,HP:0010864
+10,Abnormal,lack of speech,HP:0001344
+10,Abnormal,epilepsy,HP:0001250
+10,Abnormal,microcephaly,HP:0000252
+10,Abnormal,kyphosis,HP:0002808
+10,Abnormal,ataxic gait,HP:0002066
+10,Abnormal,Kyphosis,HP:0002808
+10,Abnormal,keratoconus,HP:0000563
+10,Abnormal,ataxic or hypermotoric limb movements,HP:0002311
+10,Abnormal,'happy' demeanour,HP:0040082
+10,Abnormal,large mouth and jaw,HP:0000154
+10,Abnormal,deep set eyes,HP:0000490
+10,Abnormal,large head size for height,HP:0004482
+10,Abnormal,Outbursts of laughter,HP:0000749
+10,Abnormal,constant happy demeanour,HP:0040082
+10,Abnormal,EEG was abnormal,HP:0002353
+10,Abnormal,Ocular abnormalities,HP:0000478
+10,Abnormal,"awkward, clumsy, heavy, and/or lilting gait",HP:0002066
+11,Abnormal,affected individuals develop both benign and malignant tumors at an increased frequency,HP:0002664
+12,Abnormal,atonic seizures,HP:0010819
+12,Abnormal,diffuse bifrontally dominant high-amplitude 1- to 3-Hz notched or triphasic or polyphasic slow waves,No Candidate Fit
+12,Abnormal,severe intractable epilepsy,HP:0032867
+12,Abnormal,atypical absences,HP:0007270
+12,Abnormal,myoclonias,HP:0001336
+12,Abnormal,generalized extensor tonic seizures,HP:0010818
+12,Abnormal,flexor spasms,HP:0001257
+12,Abnormal,drug-responsive mild epilepsy,HP:0001250
+12,Abnormal,atypical absences,HP:0007270
+12,Abnormal,maternally inherited chromosome 15q11-13 deletions produce severe epilepsy,HP:0001250
+12,Abnormal,"Loss-of-function UBE3A mutations, uniparental disomy, or methylation imprint abnormalities in AS are associated with relatively mild epilepsy",HP:0001250

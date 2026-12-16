@@ -1,0 +1,109 @@
+Patient ID,Category,Phenotype name,HPO ID
+1,Abnormal,Schwannomas in the skin,HP:0100008
+1,Abnormal,skin tumors are the first clinical symptoms,HP:0008069
+1,Abnormal,neurofibromatosis-2-related skin tumors,HP:0008069
+1,Abnormal,40 skin tumors (36 schwannomas and four neurofibromas),HP:0008069
+2,Abnormal,microcephaly,HP:0000252
+2,Abnormal,hypopigmentation,HP:0001010
+2,Abnormal,seizures,HP:0001250
+2,Abnormal,severe developmental delay and/or mental retardation,HP:0011344
+2,Abnormal,profound speech impairment,HP:0000750
+2,Abnormal,a movement and balance disorder,HP:0100022
+2,Abnormal,AS specific behaviour typified by an easily excitable personality with an inappropriately happy affect,HP:0031844
+3,Abnormal,severe mental retardation,HP:0010864
+3,Abnormal,status epilepticus,HP:0002133
+3,Abnormal,speech disorder,HP:0002167
+3,Abnormal,stereotyped jerky movements,HP:0000733
+3,Abnormal,happy disposition and outbursts of laughter,HP:0100024
+3,Abnormal,present with epilepsy,HP:0001250
+3,Abnormal,suggestive electroencephalographic patterns,HP:0002353
+3,Abnormal,generalized epilepsy,HP:0002197
+3,Abnormal,partial epilepsy,HP:0007359
+3,Abnormal,atypical absences,HP:0007270
+3,Abnormal,myoclonic and tonic-clonic seizures,HP:0032795
+3,Abnormal,daily seizures,HP:0002197
+3,Abnormal,disabling seizures,HP:0033052
+3,Abnormal,Multiple seizure types,No Candidate Fit
+3,Abnormal,refractory epilepsy,HP:0031375
+3,Abnormal,early onset,HP:0034199
+3,Abnormal,stereotyped electroclinical profile,HP:0000733
+3,Abnormal,"severe, generalized, cryptogenic epilepsy",HP:0002197
+3,Abnormal,developmentally delayed infants,HP:0012758
+4,Abnormal,global developmental delay,HP:0001263
+4,Abnormal,ataxia,HP:0001251
+4,Abnormal,seizures,HP:0001250
+4,Abnormal,microcephaly,HP:0000252
+4,Abnormal,prominent jaw,HP:0000303
+4,Abnormal,wide mouth,HP:0000154
+4,Abnormal,pointed chin,HP:0000307
+4,Abnormal,Tongue thrusting,HP:0100703
+4,Abnormal,episodes of paroxysmal laughter,HP:0000749
+4,Abnormal,"wide based, ataxic gait",HP:0002136
+4,Abnormal,frequent jerky limb movements,HP:0001336
+4,Abnormal,flapping of the hands,HP:0100023
+4,Abnormal,Tone is variable in the limbs,HP:0003808
+5,Abnormal,"Between the ages of 15 and 53 years, the patients had multiple central nervous system tumors of various types--mainly, bilateral acoustic neuromas.",HP:0009589
+5,Abnormal,Two or more tumors eventually developed in 20 of the patients; 9 had evidence of only bilateral acoustic neuromas.,HP:0009589
+5,Abnormal,Meningiomas and ependymomas were more common among the young patients; those who initially presented with acoustic neuromas were nearly a decade older.,HP:0009588
+5,Abnormal,Intracranial nontumoral calcifications were present in most patients and were also found in symptom-free children.,HP:0430048
+6,Abnormal,severe mental retardation,HP:0010864
+6,Abnormal,seizures,HP:0001250
+6,Abnormal,ataxia-like incoordination,HP:0002311
+6,Abnormal,ataxic-like movements,HP:0001251
+6,Abnormal,"frequent, unprovoked and prolonged bouts of laughter",HP:0000748
+6,Abnormal,facial appearance,HP:0001999
+7,Abnormal,"posterior subcapsular or capsular, cortical, or mixed lens opacities",HP:0007787
+7,Abnormal,retinal hamartomas,HP:0009594
+7,Abnormal,Three asymptomatic mutation carriers had cataracts,HP:0000518
+7,Abnormal,developmental abnormalities of the eye,HP:0012372
+7,Abnormal,ocular motor deficits,HP:0000597
+7,Abnormal,plaque-like posterior subcapsular or capsular cataract and cortical cataract with onset under the age of 30 years.,HP:0007787
+8,Abnormal,myoclonic status epilepticus,HP:0032667
+8,Abnormal,Angelman's syndrome,HP:0001360
+8,Abnormal,movement problems,HP:0100022
+8,Abnormal,long-lasting periods of jerky movements,HP:0001336
+8,Abnormal,partial seizures with eye deviation and vomiting,HP:0011165
+8,Abnormal,"nonprogressive, age-dependent myoclonic encephalopathy with a prominent occipital involvement",HP:0007030
+8,Abnormal,ataxia is a constant symptom in Angelman's syndrome,HP:0002470
+9,Abnormal,Epilepsy,HP:0001250
+9,Abnormal,abnormal EEG,HP:0002353
+9,Abnormal,Hypopigmentation,HP:0001010
+9,Abnormal,severe mental retardation,HP:0010864
+9,Abnormal,ataxic,HP:0001251
+9,Abnormal,severely retarded,HP:0010864
+9,Abnormal,lacking recognisable speech,HP:0002546
+9,Abnormal,skewed in distribution,HP:0000267
+9,Abnormal,poor postnatal head growth,HP:6001484
+9,Abnormal,Hypotonia at birth,HP:0001319
+9,Abnormal,neonatal feeding difficulties,HP:0011968
+9,Abnormal,oculocutaneous albinism,HP:0001107
+9,Abnormal,could not walk independently,HP:0002505
+9,Abnormal,Disrupted sleep patterns,HP:0002360
+9,Abnormal,ataxic movements,HP:0001251
+9,Abnormal,absent language,HP:0002300
+9,Abnormal,"large, wide mouth",HP:0010806
+10,Abnormal,severe intellectual disability,HP:0010864
+10,Abnormal,lack of speech,HP:0001344
+10,Abnormal,epilepsy,HP:0001250
+10,Abnormal,keratoconus,HP:0000563
+10,Abnormal,deletion of chromosome 15(q11-13),HP:0009935
+10,Abnormal,ataxic or hypermotoric limb movements,HP:0002311
+10,Abnormal,large mouth and jaw with deep set eyes,HP:0000154
+10,Abnormal,microcephaly in nine patients,HP:0000252
+10,Abnormal,EEG was abnormal in 10/10 patients.,HP:0002353
+10,Abnormal,Ocular abnormalities were reported in 3/8 patients (37.5%),HP:0000478
+10,Abnormal,4/11 (36%) had developed kyphosis.,HP:0002808
+10,Abnormal,"All nine who walked were ataxic with an awkward, clumsy, heavy, and/or lilting gait.",HP:0002066
+11,Abnormal,Neurofibromatosis 1 and neurofibromatosis 2 are autosomal dominant genetic disorders,HP:0001067
+11,Abnormal,affected individuals develop both benign and malignant tumors at an increased frequency.,HP:0002664
+12,Abnormal,atonic seizures,HP:0010819
+12,Abnormal,"characteristic EEGs with diffuse bifrontally dominant high-amplitude 1- to 3-Hz notched or triphasic or polyphasic slow waves, or slow and sharp waves.",No Candidate Fit
+12,Abnormal,severe intractable epilepsy,HP:0032868
+12,Abnormal,atypical absences,HP:0007270
+12,Abnormal,myoclonias,HP:0001336
+12,Abnormal,generalized extensor tonic seizures,HP:0010818
+12,Abnormal,flexor spasms,HP:0004305
+12,Abnormal,Epileptic spasms were recorded in AS patients as old as 41 years.,HP:0011097
+12,Abnormal,drug-responsive mild epilepsy,HP:0001250
+12,Abnormal,produce severe epilepsy.,HP:0001250
+12,Abnormal,relatively mild epilepsy,HP:0007359
