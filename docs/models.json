@@ -2666,5 +2666,42 @@
   "source": "scout",
   "added": "2026-12-15",
   "status_reason": "31.3B model: runs when the benchmark is started with 'include 15B+ models' ticked"
+ },
+ {
+  "id": "nvidia-nemotron-labs-cascade-3-30b-a3b",
+  "name": "Nemotron-Labs-Cascade-3-30B-A3B",
+  "size": "31.6B",
+  "params_b": 31.6,
+  "licence": "other",
+  "ollama_tag": "hf.co/mradermacher/Nemotron-Labs-Cascade-3-30B-A3B-GGUF:Q4_K_M",
+  "hf": "nvidia/Nemotron-Labs-Cascade-3-30B-A3B",
+  "source": "scout",
+  "added": "2026-12-21"
+ },
+ {
+  "id": "mia-ailab-nemochonk-flash-422b-a24b-preview-exl3-3-0bpw",
+  "name": "NemoChonk-Flash-422B-A24B-Preview-EXL3-3.0bpw",
+  "size": "88.7B",
+  "params_b": 88.7,
+  "licence": "other",
+  "ollama_tag": null,
+  "hf": "Mia-AiLab/NemoChonk-Flash-422B-A24B-Preview-EXL3-3.0bpw",
+  "source": "scout",
+  "added": "2026-12-21",
+  "server_only": true,
+  "status_reason": "Large model (88.7B): cannot test on the free Kaggle GPUs, server test needed"
+ },
+ {
+  "id": "mia-ailab-nemochonk-flash-422b-a24b-preview-exl3-1-75bpw",
+  "name": "NemoChonk-Flash-422B-A24B-Preview-EXL3-1.75bpw",
+  "size": "57.0B",
+  "params_b": 57.0,
+  "licence": "other",
+  "ollama_tag": null,
+  "hf": "Mia-AiLab/NemoChonk-Flash-422B-A24B-Preview-EXL3-1.75bpw",
+  "source": "scout",
+  "added": "2026-12-21",
+  "server_only": true,
+  "status_reason": "Large model (57.0B): cannot test on the free Kaggle GPUs, server test needed"
  }
 ]
