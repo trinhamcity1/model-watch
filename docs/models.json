@@ -2689,7 +2689,8 @@
   "source": "scout",
   "added": "2026-12-21",
   "server_only": true,
-  "status_reason": "Large model (88.7B): cannot test on the free Kaggle GPUs, server test needed"
+  "status_reason": "Large model (88.7B): cannot test on the free Kaggle GPUs, server test needed",
+  "blocked": "unverified: could not read Mia-AiLab/NemoChonk-Flash-422B-A24B-Preview-EXL3-3.0bpw on Hugging Face (HTTP 401); checked again next run"
  },
  {
   "id": "mia-ailab-nemochonk-flash-422b-a24b-preview-exl3-1-75bpw",
@@ -2703,5 +2704,16 @@
   "added": "2026-12-21",
   "server_only": true,
   "status_reason": "Large model (57.0B): cannot test on the free Kaggle GPUs, server test needed"
+ },
+ {
+  "id": "mincofficial-minico-m2-1-1-7b",
+  "name": "Minico-M2.1-1.7B",
+  "size": "1.7B",
+  "params_b": 1.7,
+  "licence": "other",
+  "ollama_tag": "hf.co/Mincofficial/Minico-M2.1-1.7B-GGUF:Q4_K_M",
+  "hf": "Mincofficial/Minico-M2.1-1.7B",
+  "source": "scout",
+  "added": "2026-12-28"
  }
 ]
