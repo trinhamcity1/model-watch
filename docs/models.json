@@ -2676,7 +2676,8 @@
   "ollama_tag": "hf.co/mradermacher/Nemotron-Labs-Cascade-3-30B-A3B-GGUF:Q4_K_M",
   "hf": "nvidia/Nemotron-Labs-Cascade-3-30B-A3B",
   "source": "scout",
-  "added": "2026-12-21"
+  "added": "2026-12-21",
+  "status_reason": "31.6B model: runs when the benchmark is started with 'include 15B+ models' ticked"
  },
  {
   "id": "mia-ailab-nemochonk-flash-422b-a24b-preview-exl3-3-0bpw",
@@ -2688,8 +2689,7 @@
   "hf": "Mia-AiLab/NemoChonk-Flash-422B-A24B-Preview-EXL3-3.0bpw",
   "source": "scout",
   "added": "2026-12-21",
-  "server_only": true,
-  "status_reason": "Large model (88.7B): cannot test on the free Kaggle GPUs, server test needed",
+  "status_reason": "Not screened: unverified: could not read Mia-AiLab/NemoChonk-Flash-422B-A24B-Preview-EXL3-3.0bpw on Hugging Face (HTTP 401); checked again next run",
   "blocked": "unverified: could not read Mia-AiLab/NemoChonk-Flash-422B-A24B-Preview-EXL3-3.0bpw on Hugging Face (HTTP 401); checked again next run"
  },
  {
@@ -2703,7 +2703,7 @@
   "source": "scout",
   "added": "2026-12-21",
   "server_only": true,
-  "status_reason": "Large model (57.0B): cannot test on the free Kaggle GPUs, server test needed"
+  "status_reason": "Large model (57B): cannot test on the free Kaggle GPUs, server test needed"
  },
  {
   "id": "mincofficial-minico-m2-1-1-7b",
@@ -2714,6 +2714,7 @@
   "ollama_tag": "hf.co/Mincofficial/Minico-M2.1-1.7B-GGUF:Q4_K_M",
   "hf": "Mincofficial/Minico-M2.1-1.7B",
   "source": "scout",
-  "added": "2026-12-28"
+  "added": "2026-12-28",
+  "status_reason": "In the queue for the benchmark"
  }
 ]
