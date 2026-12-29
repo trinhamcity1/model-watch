@@ -2715,6 +2715,35 @@
   "hf": "Mincofficial/Minico-M2.1-1.7B",
   "source": "scout",
   "added": "2026-12-28",
-  "status_reason": "In the queue for the benchmark"
+  "results": {
+   "hpo_rag": {
+    "id68": {
+     "task_version": 2,
+     "tier": "full",
+     "date": "2026-12-29",
+     "ok": false,
+     "reason": "model download failed (check the tag)",
+     "gpus": [
+      "Tesla T4, 15360 MiB",
+      "Tesla T4, 15360 MiB"
+     ],
+     "hpo_version": "hp/releases/2026-09-01",
+     "rag_hpo_commit": "080fc3a04c91ee45c8986076765f4d4b4f14ddd9"
+    },
+    "gscplus": {
+     "task_version": 2,
+     "tier": "full",
+     "date": "2026-12-29",
+     "ok": false,
+     "reason": "model download failed (check the tag)",
+     "gpus": [
+      "Tesla T4, 15360 MiB",
+      "Tesla T4, 15360 MiB"
+     ],
+     "hpo_version": "hp/releases/2026-09-01",
+     "rag_hpo_commit": "080fc3a04c91ee45c8986076765f4d4b4f14ddd9"
+    }
+   }
+  }
  }
 ]
